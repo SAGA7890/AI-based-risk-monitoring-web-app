@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo E-Commerce Store</title>
+
+  <!-- Shop-specific styles -->
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+  <div class="shop-container">
+    <h2>Demo E-Commerce Store</h2>
+
+    <!-- Cart info -->
+    <div class="cart-bar">
+      Cart Items: <span id="cartCount">0</span>
+    </div>
+
+    <!-- Products grid -->
+    <div class="products">
+
+      <div class="product-card">
+        <h3>Wireless Headphones</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart('Headphones')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <h3>Smart Watch</h3>
+        <p>₹2999</p>
+        <button onclick="addToCart('Watch')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <h3>Bluetooth Speaker</h3>
+        <p>₹1499</p>
+        <button onclick="addToCart('Speaker')">Add to Cart</button>
+      </div>
+
+    </div>
+
+    <!-- Actions -->
+    <div class="action-buttons">
+      <button onclick="checkout()">Checkout</button>
+      <button onclick="logout()">Logout</button>
+    </div>
+
+    <!-- Threat indicator -->
+    <div id="threatBox">
+      Threat Status: UNKNOWN
+    </div>
+
+    <!-- Output -->
+    <pre id="out"></pre>
+  </div>
+
+  <!-- Script -->
+  <script src="shop.js"></script>
+
+</body>
+</html>

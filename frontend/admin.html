@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Logs</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+  <h2>Admin – Security Logs</h2>
+
+  <button onclick="logout()">Logout</button>
+
+  <table id="logTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>User</th>
+        <th>Action</th>
+        <th>IP</th>
+        <th>Time</th>
+        <th>Risk</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Logs will load here -->
+    </tbody>
+  </table>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

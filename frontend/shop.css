@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+}
+
+.shop-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.cart-bar {
+  background: #eee;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.action-buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  background: #007bff;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+
+#threatBox {
+  margin-top: 15px;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+pre {
+  margin-top: 10px;
+  background: #111;
+  color: #00ff90;
+  padding: 10px;
+}
